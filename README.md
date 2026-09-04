@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I am a B.Tech student with a strong interest in technology and problem-solving.  <br><br>📚 **What I’m learning now:**  <br>- Advanced Data Structures  <br>- Deep Learning  <br><br>🛠 **Currently working on:**  <br>- Developing strong foundations in Artificial Intelligence & Machine Learning (AIML)  <br>- Improving problem-solving skills through Data Structures & Algorithms (DSA) <br><br>🤝 **Looking to collaborate on:**  <br>- Hackathons  <br>- Coding competitions focused on solving real-world problems  <br>
+🎓 I am a B.Tech student with a strong interest in technology and problem-solving.  <br><br>📚 **What I’m learning now:**  <br>- Advanced Data Structures  <br>- Gen and Agentic AI  <br><br>🛠 **Currently working on:**  <br>- Deployable AI projects  <br>- Improving problem-solving skills through Data Structures & Algorithms (DSA) <br><br>🤝 **Looking to collaborate on:**  <br>- Hackathons  <br>- Coding competitions focused on solving real-world problems  <br>
 
 
 <h3 align="left">Connect with me:</h3>
