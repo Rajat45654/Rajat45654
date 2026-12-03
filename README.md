@@ -18,12 +18,17 @@ A local research assistant that searches academic papers, drafts an answer, and 
 
 A Django app for booking home services. Customers can schedule a provider, review a completed booking, and get recommendations based on their booking history and ratings.
 
-## Skills
+## Technical skills
 
-| Area | Selected skills |
+| Area | Skills and tools |
 | --- | --- |
-| Programming | Python, C++, SQL, data structures and algorithms |
-| Backend | REST API design with FastAPI and Django, relational database design |
-| Applied ML | Information retrieval, recommendation systems, scikit-learn |
+| **Languages** | Python, C++, C, JavaScript, SQL |
+| **Backend & distributed systems** | FastAPI, Django, REST API design, distributed systems, asyncio, WebSockets, Server-Sent Events (SSE) |
+| **Databases** | PostgreSQL, SQLite, Redis, relational database design |
+| **Machine learning & vision** | Machine learning, deep learning, convolutional neural networks (CNNs), computer vision, natural language processing (NLP), recommendation systems |
+| **ML libraries** | PyTorch, Hugging Face Transformers, scikit-learn, OpenCV, NumPy |
+| **Generative AI & retrieval** | Agentic RAG, information retrieval with FAISS and BM25, LangChain, LangGraph, LLMs (Mistral and Gemini), LoRA/PEFT fine-tuning, prompt engineering |
+| **Development & testing** | Git, GitHub, Docker, CI/CD with GitHub Actions, pytest |
+| **CS fundamentals** | Data structures and algorithms, object-oriented programming, operating systems, computer networks, compilers |
 
 I enjoy teaming up for hackathons and coding competitions. [LeetCode](https://leetcode.com/u/rajatcd45654/) · [Codeforces](https://codeforces.com/profile/rajatm45654) · [CodeChef](https://www.codechef.com/users/rajatm45654)
